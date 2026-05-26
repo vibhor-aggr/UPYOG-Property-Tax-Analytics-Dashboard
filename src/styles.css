@@ -1,0 +1,420 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f6f7f9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(246, 247, 249, 0.96)),
+    #f6f7f9;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.app-shell {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 8px 0 22px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #5c6472;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+h2 {
+  font-size: 1.08rem;
+  line-height: 1.25;
+}
+
+.tenant-control {
+  display: grid;
+  gap: 6px;
+  min-width: 220px;
+}
+
+.tenant-control label {
+  color: #5c6472;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.tenant-control select,
+.chat-form input {
+  width: 100%;
+  border: 1px solid #cfd5df;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #172033;
+  outline: none;
+}
+
+.tenant-control select {
+  min-height: 42px;
+  padding: 0 12px;
+}
+
+.tenant-control select:focus,
+.chat-form input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.status-strip,
+.insight-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.status-strip span,
+.insight-strip div {
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 10px 12px;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.kpi-card {
+  min-height: 124px;
+  border: 1px solid #dfe3ea;
+  border-left-width: 5px;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 18px;
+  display: grid;
+  align-content: space-between;
+}
+
+.kpi-card p {
+  color: #5c6472;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.kpi-card strong {
+  display: block;
+  margin-top: 18px;
+  color: #111827;
+  font-size: 1.72rem;
+  line-height: 1.15;
+}
+
+.kpi-card.blue {
+  border-left-color: #2563eb;
+}
+
+.kpi-card.green {
+  border-left-color: #059669;
+}
+
+.kpi-card.red {
+  border-left-color: #dc2626;
+}
+
+.kpi-card.amber {
+  border-left-color: #d97706;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(360px, 0.85fr);
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.content-grid.lower {
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 0.9fr);
+}
+
+.panel {
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  background: #ffffff;
+  min-width: 0;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 18px 10px;
+}
+
+.panel-heading p {
+  margin-top: 4px;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.chart-frame {
+  height: 382px;
+  padding: 8px 12px 6px;
+}
+
+.chart-frame.compact {
+  height: 382px;
+}
+
+.chart-tooltip {
+  display: grid;
+  gap: 4px;
+  border: 1px solid #dfe3ea;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 10px 12px;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+.chart-tooltip span {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  padding: 0 18px 18px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+th,
+td {
+  border-bottom: 1px solid #edf0f4;
+  padding: 11px 8px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+th:first-child,
+td:first-child {
+  text-align: left;
+}
+
+th {
+  color: #5c6472;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+td {
+  color: #172033;
+  font-size: 0.9rem;
+}
+
+.chat-panel {
+  display: grid;
+  grid-template-rows: auto auto minmax(260px, 1fr) auto;
+}
+
+.sample-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 18px 12px;
+}
+
+.sample-row button {
+  border: 1px solid #cfd5df;
+  border-radius: 8px;
+  background: #f9fafb;
+  color: #374151;
+  padding: 7px 9px;
+  font-size: 0.78rem;
+  text-align: left;
+}
+
+.sample-row button:hover {
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+
+.messages {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  max-height: 360px;
+  overflow-y: auto;
+  padding: 0 18px 16px;
+}
+
+.message {
+  width: min(92%, 620px);
+  border-radius: 8px;
+  padding: 11px 12px;
+}
+
+.message p {
+  line-height: 1.45;
+}
+
+.message span {
+  display: block;
+  margin-top: 6px;
+  color: #6b7280;
+  font-size: 0.76rem;
+}
+
+.message.user {
+  justify-self: end;
+  background: #e7f0ff;
+  border: 1px solid #bfd4ff;
+}
+
+.message.assistant {
+  justify-self: start;
+  background: #f8fafc;
+  border: 1px solid #dfe3ea;
+}
+
+.chat-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  border-top: 1px solid #edf0f4;
+  padding: 14px 18px 18px;
+}
+
+.chat-form input {
+  min-height: 42px;
+  padding: 0 12px;
+}
+
+.chat-form button {
+  min-height: 42px;
+  border: 0;
+  border-radius: 8px;
+  background: #111827;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0 18px;
+}
+
+.insight-strip {
+  margin-bottom: 0;
+}
+
+.insight-strip div {
+  display: grid;
+  gap: 3px;
+  min-width: 220px;
+}
+
+.insight-label {
+  color: #6b7280;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.insight-strip strong {
+  color: #172033;
+}
+
+@media (max-width: 1100px) {
+  .kpi-grid,
+  .content-grid,
+  .content-grid.lower {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    padding: 18px;
+  }
+
+  .topbar,
+  .content-grid,
+  .content-grid.lower,
+  .kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    display: grid;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .tenant-control {
+    min-width: 0;
+  }
+
+  .content-grid,
+  .content-grid.lower {
+    display: grid;
+  }
+
+  .chart-frame,
+  .chart-frame.compact {
+    height: 340px;
+  }
+
+  .chat-form {
+    grid-template-columns: 1fr;
+  }
+}
+
